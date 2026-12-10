@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-look="gold">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sheshadrie Priyasad — In Bloom</title>
+  <meta name="description" content="Sheshadrie Priyasad: Sri Lankan actress, television presenter and YouTuber. Films, stories and photos.">
+  <meta name="theme-color" content="#fbf4e8">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+  <!-- ============ LOADER: a flower opens ============ -->
+  <div id="loader" role="status" aria-label="Loading">
+    <svg class="bloom" viewBox="-100 -100 200 200" aria-hidden="true">
+      <g id="bloomOuter"></g>
+      <g id="bloomInner"></g>
+      <circle class="heart" r="14"/>
+    </svg>
+    <p class="loader-name">Sheshadrie</p>
+    <p class="loader-sub">in bloom · <span id="pct">0</span>%</p>
+    <button type="button" id="skip">Skip</button>
+  </div>
+
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <a class="logo" href="#home">✿ Sheshadrie</a>
+    <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#looks">Colours</a>
+      <a href="#story">Story</a>
+      <a href="#films">Films</a>
+      <a href="#channel">Channel</a>
+      <a href="#walk">Photos</a>
+      <a href="#hello">Say hello</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="eyebrow">Actress · Television presenter · YouTuber</p>
+        <h1><span>Sheshadrie</span> <em>Priyasad</em></h1>
+        <p class="lede">She was four when she first stood in front of a film camera. Nearly thirty years later, she is still in full bloom.</p>
+        <div class="actions">
+          <a class="btn solid" href="#films">See her films</a>
+          <button type="button" class="btn" data-flowers>Send her a flower ✿</button>
+        </div>
+      </div>
+      <div class="hero-art" id="heroArt">
+        <figure class="arch a-main"><img src="assets/img/gold-1.jpg" alt="Sheshadrie in a golden saree"></figure>
+        <figure class="arch a-left"><img src="assets/img/blue-1.jpg" alt="Sheshadrie in a blue dress in a garden"></figure>
+        <figure class="arch a-right"><img src="assets/img/safari-2.jpg" alt="Sheshadrie smiling on safari"></figure>
+        <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+          <path id="sealPath" d="M60 60 m-45 0 a45 45 0 1 1 90 0 a45 45 0 1 1 -90 0" fill="none"/>
+          <text><textPath href="#sealPath" textLength="278">BORN IN DECEMBER ✿ COLOMBO ✿ 1991 ✿</textPath></text>
+          <text x="60" y="68" class="seal-f">✿</text>
+        </svg>
+      </div>
+    </section>
+
+    <div class="numbers">
+      <div><b data-count="1997">1997</b><span>first film, as a child</span></div>
+      <div><b data-count="11">11</b><span>films released</span></div>
+      <div><b data-count="860" data-suffix="K">860K</b><span>Instagram followers, Dec 2026</span></div>
+      <div><b data-count="416" data-suffix="K">416K</b><span>YouTube subscribers, Dec 2026</span></div>
+    </div>
+
+    <!-- ============ THREE COLOURS ============ -->
+    <section class="looks" id="looks">
+      <header class="head reveal">
+        <p class="eyebrow">Wardrobe</p>
+        <h2>Pick her colour</h2>
+        <p>Each one repaints the whole garden.</p>
+      </header>
+      <div class="swatches reveal" role="group" aria-label="Choose a colour">
+        <button type="button" data-set="gold" aria-pressed="true"><i style="background:#d9a52b"></i>Marigold</button>
+        <button type="button" data-set="blue" aria-pressed="false"><i style="background:#2d4390"></i>Blue lotus</button>
+        <button type="button" data-set="cocoa" aria-pressed="false"><i style="background:#6e432f"></i>Cinnamon</button>
+      </div>
+      <div class="look reveal">
+        <button type="button" class="look-main" id="lookMain" aria-label="Next photo in this colour"><img id="lookImg" src="assets/img/gold-1.jpg" alt=""></button>
+        <div class="look-side">
+          <h3 id="lookTitle">Marigold</h3>
+          <p id="lookText">A golden saree, jhumka earrings and a white wall: December, dressed for a celebration.</p>
+          <div class="thumbs" id="thumbs"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STORY VINE ============ -->
+    <section class="story" id="story">
+      <header class="head reveal">
+        <p class="eyebrow">Her story</p>
+        <h2>How she grew</h2>
+      </header>
+      <ol class="vine" id="vine">
+        <li class="reveal"><time>1991</time><div><h3>A December baby</h3><p>Born on 2 December in Colombo, the middle of three sisters. All three became actresses. Her father, Dinesh Priyasad, is a film maker.</p></div></li>
+        <li class="reveal"><time>1997</time><div><h3>First film, aged four</h3><p>She appears as a child artist in <em>Apaye Thathpara Asu Haradahak</em>, directed by her father.</p></div></li>
+        <li class="reveal"><time>Childhood</time><div><h3>Punchi Panchi</h3><p>She co-hosts the children's programme on Sirasa TV with her elder sister Dinakshie.</p></div></li>
+        <li class="reveal"><time>2011</time><div><h3>First grown-up lead</h3><p><em>Challenges</em>, playing Sharanya.</p></div></li>
+        <li class="reveal"><time>2016</time><div><h3>An award for Zoom</h3><p>A merit award for her role as Shanuli in <em>Zoom</em>.</p></div></li>
+        <li class="reveal"><time>2021</time><div><h3>New chapters</h3><p>The television dramas <em>Aaliya</em> and <em>Once Upon a Time in Colombo</em>, and her marriage to Krishan Perera.</p></div><img src="assets/img/carousel.jpg" alt="Sheshadrie and Krishan in front of a Christmas carousel" loading="lazy"></li>
+        <li class="reveal"><time>Today</time><div><h3>On screens big and small</h3><p>Three films listed for 2026, more on the way, and a YouTube channel she shares with Krishan.</p></div><img src="assets/img/christmas.jpg" alt="Sheshadrie in a red top holding a Christmas show title" loading="lazy"></li>
+      </ol>
+    </section>
+
+    <!-- ============ FILMS ============ -->
+    <section class="films" id="films">
+      <header class="head reveal">
+        <p class="eyebrow">Cinema</p>
+        <h2>Now showing</h2>
+        <p>Watch a trailer, then turn over the seed packets below.</p>
+      </header>
+
+      <div class="features">
+        <article class="feature reveal">
+          <button type="button" class="screen" data-video="_uqcGvDpPfI" data-title="Agnijaya">
+            <img src="assets/img/agnijaya-1.jpg" alt="Sheshadrie in the Agnijaya promo" loading="lazy">
+            <img src="assets/img/agnijaya-2.jpg" alt="" loading="lazy">
+            <img src="assets/img/agnijaya-3.jpg" alt="" loading="lazy">
+            <span>▶</span>
+          </button>
+          <h3>Agnijaya</h3><p>2026 · watch the promo</p>
+        </article>
+        <article class="feature reveal">
+          <button type="button" class="screen fit" data-video="xi7MSUPsT50" data-title="Rahai Jeewithe">
+            <img src="assets/img/rahai.jpg" alt="Title card from the Rahai Jeewithe teaser" loading="lazy">
+            <span>▶</span>
+          </button>
+          <h3>Rahai Jeewithe</h3><p>2026 · directed by Dinesh Priyasad</p>
+        </article>
+      </div>
+
+      <div class="packets" id="packets"></div>
+
+      <div class="buds reveal">
+        <h3>Still in bud</h3>
+        <ul>
+          <li>Honeymoon Tomorrow</li>
+          <li>Tharu Athara <small>as Subhani</small></li>
+          <li>Adda Lanuwa Damma Kodiya</li>
+          <li>Colombo 13</li>
+        </ul>
+        <h3>On television</h3>
+        <ul>
+          <li>Aaliya <small>2021</small></li>
+          <li>Once Upon a Time in Colombo <small>2021</small></li>
+          <li>Pahe Lamai <small>2025</small></li>
+          <li>Punchi Panchi <small>children's show host</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CHANNEL ============ -->
+    <section class="channel" id="channel">
+      <header class="head reveal">
+        <p class="eyebrow">YouTube</p>
+        <h2>Sheshadrie Krishan Online</h2>
+        <p>416K subscribers · 466 videos of trips, behind-the-scenes days and life at home.</p>
+      </header>
+      <div class="vlogs" id="vlogs"></div>
+      <p class="center reveal"><a class="btn solid" href="https://www.youtube.com/@SheshadrieKrishanOnline" target="_blank" rel="noopener">Visit the channel ↗</a></p>
+    </section>
+
+    <!-- ============ PHOTO WALK ============ -->
+    <section class="walk" id="walk">
+      <div class="walk-stick" id="walkStick">
+        <header class="head">
+          <p class="eyebrow">Photos</p>
+          <h2>A walk through the garden</h2>
+          <p id="walkHint">Keep scrolling. Tap a photo to see it large.</p>
+        </header>
+        <div class="track-wrap" id="trackWrap"><div class="track" id="track"></div></div>
+        <div class="walk-bar" aria-hidden="true"><i id="walkBar"></i></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="hello" id="hello">
+      <div class="hello-card reveal">
+        <img src="assets/img/blue-2.jpg" alt="Sheshadrie standing by a wall of leaves" loading="lazy">
+        <div>
+          <p class="eyebrow">Say hello</p>
+          <h2>Leave a flower</h2>
+          <p id="flowerMsg">Press the button and fill her garden.</p>
+          <button type="button" class="btn solid" data-flowers>Send a flower ✿</button>
+          <ul class="links">
+            <li><a href="https://www.instagram.com/sheshadriepriyasad/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.youtube.com/@SheshadrieKrishanOnline" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://www.linkedin.com/in/sheshadrie-priyasad-6a0464296/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.imdb.com/name/nm8290747/" target="_blank" rel="noopener">IMDb</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Sheshadri_Priyasad" target="_blank" rel="noopener">Wikipedia</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sheshadrie Priyasad</p>
+    <small>Photos from Sheshadrie's public Instagram and YouTube channel. Film stills belong to their producers.</small>
+  </footer>
+
+  <dialog class="box" id="box" aria-label="Viewer">
+    <button type="button" class="box-x" id="boxX" aria-label="Close">✕</button>
+    <div id="boxBody"></div>
+    <div class="box-navs">
+      <button type="button" id="boxPrev" aria-label="Previous photo">‹</button>
+      <button type="button" id="boxNext" aria-label="Next photo">›</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
